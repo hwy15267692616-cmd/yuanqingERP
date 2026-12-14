@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Windows 脚本保持 CRLF，避免 bat/vbs 换行符被改坏
+*.bat text eol=crlf
+*.vbs text eol=crlf

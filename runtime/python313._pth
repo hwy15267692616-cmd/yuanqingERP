@@ -1,0 +1,7 @@
+python313.zip
+.
+..
+Lib/site-packages
+
+# 让嵌入式解释器加载上级目录（app 所在处）及 site-packages 中的第三方依赖
+import site
